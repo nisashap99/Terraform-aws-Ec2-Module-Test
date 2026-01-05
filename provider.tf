@@ -6,10 +6,10 @@ terraform {
     }
   }
   backend "s3" {
-    bucket         = "expense-project-ec2"
+    bucket         = "expense-project-env-dev"
     region         = "us-east-1"
     key            = "Project-expense-ec2"
-    dynamodb_table = "expense-project-ec2"
+    dynamodb_table = "expense-project-env-dev"
   }
 }
 
